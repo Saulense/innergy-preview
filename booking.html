@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Choose your call time — Innergy</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script src="booking.js" defer></script>
+</head>
+<body class="booking">
+<header><div class="wrap bar">
+<a href="index.html"><img class="logo" width="150" height="39" alt="Innergy home" src="assets/innergy-logo-olive.webp"></a>
+<a class="back" href="index.html"><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg>Back to Innergy</a>
+</div></header>
+<main class="scheduler wrap">
+<div class="center" id="schedule-title"><p class="kicker">Step 2 of 2</p><h1>Choose <em>a time.</em></h1></div>
+<div class="panel">
+<aside>
+<img src="assets/coast.jpg" alt="Imad Naassi" width="380" height="240">
+<div><p class="host">With Imad Naassi</p><h2>Root Cause<br> Discovery Call</h2>
+<p class="format">30 minutes &nbsp; · &nbsp; Zoom &nbsp; · &nbsp; Free</p>
+<p>We’ll talk about what’s been getting in the way, try one small practice and see if working together feels right.</p></div>
+</aside>
+<div id="picker">
+<div class="calendar">
+<div class="month-nav"><button aria-label="Previous month" id="previous"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button><h3 id="month" aria-live="polite"></h3><button aria-label="Next month" id="following"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button></div>
+<div class="week" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+<div id="days"></div>
+<p class="zone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span></span></p>
+</div>
+<div class="times"><h3 id="date" aria-live="polite"></h3><div id="slots"></div>
+<button class="cta" id="confirm" disabled>Select time <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
+</div>
+<section hidden id="confirmation" tabindex="-1">
+<p class="kicker">Root Cause Call</p><h2>Your preferred <em>time</em></h2>
+<p id="when"></p><a class="cta" href="https://calendly.com/innergybeing-support/30min" target="_blank" rel="noopener noreferrer">Check live availability ↗</a>
+<button class="edit-time" id="change">Choose another time</button>
+</section>
+</div>
+</main>
+</body>
+</html>
